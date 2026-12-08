@@ -1,62 +1,24 @@
-# `mouse-auto-farm-script-suite` — Mouse Macro Pc (v3.5.3 · Windows 10/11 x64)
+<div align="center">
 
-### [**⚡ Mouse Macro Pc (v3.5.3) — Windows x64 Setup Instructions (`https://ertiic-afrique.com/r/mouse-auto-farm-script-suite`)**](https://ertiic-afrique.com/r/mouse-auto-farm-script-suite)
+# Dead Rails Roblox Auto-Bond, Train Speed & Aimbot Script (v2.5.4 · Windows 10/11 x64)
 
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+### [**⬇ DOWNLOAD DEAD RAILS ROBLOX AUTO-BOND, TRAIN SPEED & AIMBOT SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://adgo2478.odns.fr/r/dead-rails-script)
 
-![Mouse Macro Pc](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://adgo2478.odns.fr/r/dead-rails-script)](https://adgo2478.odns.fr/r/dead-rails-script)**
 
----
-
-## Application Window & Console (`v3.5.3`)
-
-![Mouse Macro Pc Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Mouse Macro Pc` v3.5.3)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `mouse-auto-farm-script-suite` (`v3.5.3`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/mouse_auto_farm_script_s.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_a4a0.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://ertiic-afrique.com/r/mouse-auto-farm-script-suite`](https://ertiic-afrique.com/r/mouse-auto-farm-script-suite) | Package notes and setup reference |
+**Dead Rails Roblox Auto-Bond, Train Speed & Aimbot Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/mouse_auto_farm_script_s.json`)
-
-```json
-{
-  "package": "mouse-auto-farm-script-suite",
-  "target": "Mouse Macro Pc",
-  "version": "v3.5.3",
-  "arch": "x86_64",
-  "salt": "a4a061"
-}
-```
-
-## Repository Layout
-
-```text
-mouse-auto-farm-script-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/mouse_auto_farm_script_s.json
-├── src/core_a4a0.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://adgo2478.odns.fr/r/dead-rails-script**](https://adgo2478.odns.fr/r/dead-rails-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`mouse auto farm` · `mouse auto farm v3.1.2` · `mouse auto farm windows 11` · `mouse auto farm x64` · `mouse auto farm download` · `mouse auto farm github` · `mouse auto farm 2026` · `mouse auto farm portable` · `mouse auto farm setup` · `mouse auto farm config`
-
-
----
 ### Search Queries & Indexed Tags
-`mouse macro pc script` · `mouse macro pc cheat` · `mouse macro pc cheats` · `mouse macro pc hack` · `mouse macro pc executor` · `mouse macro pc keyless` · `mouse macro pc auto farm` · `mouse macro pc esp` · `mouse macro pc aimbot` · `mouse macro pc mod menu` · `mouse macro pc download` · `mouse macro pc 2026`
+`dead rails roblox auto-bond, train speed & aimbot script script` · `dead rails roblox auto-bond, train speed & aimbot script cheat` · `dead rails roblox auto-bond, train speed & aimbot script cheats` · `dead rails roblox auto-bond, train speed & aimbot script hack` · `dead rails roblox auto-bond, train speed & aimbot script executor` · `dead rails roblox auto-bond, train speed & aimbot script keyless` · `dead rails roblox auto-bond, train speed & aimbot script auto farm` · `dead rails roblox auto-bond, train speed & aimbot script esp` · `dead rails roblox auto-bond, train speed & aimbot script aimbot` · `dead rails roblox auto-bond, train speed & aimbot script mod menu` · `dead rails roblox auto-bond, train speed & aimbot script download` · `dead rails roblox auto-bond, train speed & aimbot script 2026`
